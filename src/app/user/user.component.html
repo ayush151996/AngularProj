@@ -1,0 +1,6 @@
+<form [formGroup]="userForm" (ngSubmit)="save()">
+    <input formControlName="first_name" />
+    <input formControlName="last_name" />
+    <input formControlName="email" />
+    <button type="submit">Save</button>
+</form>
